@@ -6,11 +6,11 @@
 
 
 
-AI tools were used as development assistants during the implementation of the Warehouse Management System.
+AI tools, including ChatGPT, were used as development assistants during the implementation of the Warehouse Management System.
 
 
 
-The developer remained responsible for reviewing, adapting, integrating, and testing the generated suggestions and code.
+AI assistance supported development, debugging, testing, and documentation. The developer remained responsible for reviewing, adapting, integrating, and verifying the final implementation.
 
 
 
@@ -18,21 +18,23 @@ The developer remained responsible for reviewing, adapting, integrating, and tes
 
 
 
-AI assistance was used for:
+AI assistance was used in the following areas:
 
 
 
-1\. \*\*Project setup:\*\* Guidance on configuring the React frontend and Django REST Framework backend.
+1\. \*\*Project Setup:\*\* Guidance on configuring the React frontend and Django REST Framework backend.
 
-2\. \*\*Backend development:\*\* Assistance with Django models, serializers, API views, authentication, permissions, and management commands.
+2\. \*\*Backend Development:\*\* Assistance with Django models, serializers, API views, authentication, permissions, and management commands.
 
-3\. \*\*Frontend development:\*\* Assistance with React components, TypeScript, routing, API integration, and Material UI.
+3\. \*\*Frontend Development:\*\* Assistance with React components, TypeScript, routing, API integration, and interface development.
 
-4\. \*\*Debugging:\*\* Help interpreting errors and identifying potential fixes.
+4\. \*\*Debugging:\*\* Help interpreting errors, investigating issues, and identifying possible solutions.
 
 5\. \*\*Testing:\*\* Assistance with test planning, test execution commands, and interpreting test results.
 
-6\. \*\*Documentation:\*\* Assistance preparing README and system design documentation.
+6\. \*\*Deployment:\*\* Guidance on configuring GitHub repositories, Render, Vercel, PostgreSQL, environment variables, and deployment troubleshooting.
+
+7\. \*\*Documentation:\*\* Assistance preparing the README, system design document, and AI usage disclosure.
 
 
 
@@ -48,13 +50,17 @@ The developer was responsible for:
 
 \- Reviewing and integrating code into the application.
 
-\- Running the application locally.
+\- Configuring the development environment.
+
+\- Running the application locally and in production.
 
 \- Testing API endpoints and frontend functionality.
 
 \- Reviewing and correcting errors.
 
-\- Verifying the final project before submission.
+\- Verifying role-based access and application behavior.
+
+\- Reviewing the final project before submission.
 
 
 
@@ -62,7 +68,21 @@ The developer was responsible for:
 
 
 
-The project was tested using Django automated tests, frontend Playwright tests, Django system checks, and frontend production builds.
+The project was tested using:
+
+
+
+\- Django automated tests.
+
+\- Frontend Playwright tests.
+
+\- Django system checks.
+
+\- Frontend production builds.
+
+\- Manual testing of authentication and role-based functionality.
+
+\- Production deployment verification.
 
 
 
@@ -74,7 +94,11 @@ Only results actually verified during development should be considered confirmed
 
 
 
-AI-generated suggestions were treated as assistance rather than automatically accepted as correct. The developer remains responsible for the final submitted implementation.
+AI-generated suggestions were treated as development assistance and were reviewed before integration.
+
+
+
+The developer remains responsible for the final submitted implementation, its functionality, and its documentation.
 
 
 
