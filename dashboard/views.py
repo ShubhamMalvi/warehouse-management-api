@@ -1,6 +1,8 @@
+
 from datetime import timedelta
 
 from django.utils import timezone
+
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework.permissions import IsAuthenticated
@@ -26,18 +28,26 @@ class DashboardStatsView(APIView):
 
         free_locations = total_locations - occupied_locations
 
-        total_pallets = Pallet.objects.filter(
+        total_pallets = Pallet.objects.count()
+
+        in_stock_pallets = Pallet.objects.filter(
             status=Pallet.Status.IN_STOCK
         ).count()
 
-        shuttles = Shuttle.objects.count()
+        unloaded_pallets = Pallet.objects.filter(
+            status=Pallet.Status.UNLOADED
+        ).count()
+
+        total_shuttles = Shuttle.objects.count()
 
         return Response({
             "total_locations": total_locations,
             "occupied_locations": occupied_locations,
             "free_locations": free_locations,
             "total_pallets": total_pallets,
-            "total_shuttles": shuttles,
+            "in_stock_pallets": in_stock_pallets,
+            "unloaded_pallets": unloaded_pallets,
+            "total_shuttles": total_shuttles,
         })
 
 
@@ -52,6 +62,9 @@ class OccupancyHistoryView(APIView):
             date__range=[start_date, today]
         ).order_by("date")
 
-        serializer = OccupancyHistorySerializer(history, many=True)
+        serializer = OccupancyHistorySerializer(
+            history,
+            many=True
+        )
 
         return Response(serializer.data)
